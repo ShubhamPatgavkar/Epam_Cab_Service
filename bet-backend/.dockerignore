@@ -1,0 +1,15 @@
+.git
+.venv
+__pycache__
+*.pyc
+.pytest_cache
+.env
+*.db
+data
+e2e_tests
+tests
+docs
+scripts
+*.md
+sonar-project.properties
+.sonar
